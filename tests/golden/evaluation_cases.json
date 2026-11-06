@@ -1,0 +1,652 @@
+[
+  {
+    "id": "eval_spacer_01",
+    "description": "Cylindrical spacer with outer diameter 25mm, inner bore diameter 10mm, and height 15mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "spacer",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 25.0, "unit": "mm", "source_type": "user_stated"},
+        "inner_diameter": {"value": 10.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 15.0, "unit": "mm", "source_type": "user_stated"}
+      }
+    }
+  },
+  {
+    "id": "eval_spacer_02",
+    "description": "Small aluminum spacer with outer diameter 12mm, bore 6mm, and length 8mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "spacer",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 12.0, "unit": "mm", "source_type": "user_stated"},
+        "inner_diameter": {"value": 6.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 8.0, "unit": "mm", "source_type": "user_stated"}
+      }
+    }
+  },
+  {
+    "id": "eval_shaft_01",
+    "description": "Precision steel shaft with diameter 15mm and total length 100mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "shaft",
+      "units": "mm",
+      "dimensions": {
+        "diameter": {"value": 15.0, "unit": "mm", "source_type": "user_stated"},
+        "length": {"value": 100.0, "unit": "mm", "source_type": "user_stated"}
+      }
+    }
+  },
+  {
+    "id": "eval_shaft_02",
+    "description": "Drive shaft with diameter 20mm and length 150mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "shaft",
+      "units": "mm",
+      "dimensions": {
+        "diameter": {"value": 20.0, "unit": "mm", "source_type": "user_stated"},
+        "length": {"value": 150.0, "unit": "mm", "source_type": "user_stated"}
+      }
+    }
+  },
+  {
+    "id": "eval_flange_01",
+    "description": "Circular pipe flange with outer diameter 80mm, thickness 12mm, bolt circle diameter 60mm with 4 mounting holes of diameter 8mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "flange",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 80.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 12.0, "unit": "mm", "source_type": "user_stated"},
+        "bolt_circle_diameter": {"value": 60.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 8.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 30.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 0.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "eval_bracket_01",
+    "description": "L-shaped angle bracket with leg A 50mm, leg B 50mm, plate thickness 5mm, width 30mm, with one 6mm mounting hole on each leg.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "bracket",
+      "units": "mm",
+      "dimensions": {
+        "plate_thickness": {"value": 5.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_a": {"value": 50.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_b": {"value": 50.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 6.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 25.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 15.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "eval_enclosure_01",
+    "description": "Rectangular electronics enclosure base with length 120mm, width 80mm, height 40mm, and wall thickness 3mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "enclosure",
+      "units": "mm",
+      "dimensions": {
+        "length": {"value": 120.0, "unit": "mm", "source_type": "user_stated"},
+        "width": {"value": 80.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 40.0, "unit": "mm", "source_type": "user_stated"},
+        "wall_thickness": {"value": 3.0, "unit": "mm", "source_type": "user_stated"}
+      }
+    }
+  },
+  {
+    "id": "eval_spacer_03",
+    "description": "Flanged cylindrical bushing with flange outer diameter 35mm, sleeve outer diameter 25mm, inner bore diameter 15mm, total length 30mm, and flange thickness 6mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "spacer",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 35.0, "unit": "mm", "source_type": "user_stated"},
+        "inner_diameter": {"value": 15.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 30.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["stepped flange collar diameter 35mm thickness 6mm, barrel body diameter 25mm length 24mm"]
+    }
+  },
+  {
+    "id": "eval_spacer_04",
+    "description": "Hexagonal standoff spacer with outer diameter 14mm, inner bore diameter 4.5mm, and length 25mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "spacer",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 14.0, "unit": "mm", "source_type": "user_stated"},
+        "inner_diameter": {"value": 4.5, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 25.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["hexagonal profile"]
+    }
+  },
+  {
+    "id": "eval_spacer_05",
+    "description": "Heavy duty steel spacer sleeve with outer diameter 40mm, inner bore diameter 16mm, and height 50mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "spacer",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 40.0, "unit": "mm", "source_type": "user_stated"},
+        "inner_diameter": {"value": 16.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 50.0, "unit": "mm", "source_type": "user_stated"}
+      }
+    }
+  },
+  {
+    "id": "eval_shaft_03",
+    "description": "Stepped transmission shaft with section 1 diameter 12mm length 30mm, section 2 diameter 18mm length 60mm, and section 3 diameter 10mm length 25mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "shaft",
+      "units": "mm",
+      "dimensions": {
+        "diameter": {"value": 18.0, "unit": "mm", "source_type": "user_stated"},
+        "length": {"value": 115.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["stepped diameter sections 12mm, 18mm, 10mm"]
+    }
+  },
+  {
+    "id": "eval_shaft_04",
+    "description": "Keyed drive shaft with diameter 25mm, total length 120mm, and a longitudinal keyway slot.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "shaft",
+      "units": "mm",
+      "dimensions": {
+        "diameter": {"value": 25.0, "unit": "mm", "source_type": "user_stated"},
+        "length": {"value": 120.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["keyway slot width 6mm, depth 3.5mm, length 40mm"]
+    }
+  },
+  {
+    "id": "eval_shaft_05",
+    "description": "Precision ground dowel pin with diameter 8mm and total length 45mm with chamfered ends.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "shaft",
+      "units": "mm",
+      "dimensions": {
+        "diameter": {"value": 8.0, "unit": "mm", "source_type": "user_stated"},
+        "length": {"value": 45.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["0.5mm 45-degree chamfers on both ends"]
+    }
+  },
+  {
+    "id": "eval_shaft_06",
+    "description": "Hollow drive shaft tube with outer diameter 30mm, inner bore diameter 20mm, and length 180mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "shaft",
+      "units": "mm",
+      "dimensions": {
+        "diameter": {"value": 30.0, "unit": "mm", "source_type": "user_stated"},
+        "length": {"value": 180.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["hollow through bore diameter 20mm"]
+    }
+  },
+  {
+    "id": "eval_flange_02",
+    "description": "Six-bolt pipe flange with outer diameter 120mm, central bore 50mm, thickness 14mm, and bolt circle diameter 95mm with 6 holes of 10mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "flange",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 120.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 14.0, "unit": "mm", "source_type": "user_stated"},
+        "bolt_circle_diameter": {"value": 95.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 10.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 47.5, "unit": "mm", "source_type": "user_stated"},
+            {"value": 0.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ],
+      "features": ["central through bore diameter 50mm", "6 equally spaced bolt holes on 95mm circle"]
+    }
+  },
+  {
+    "id": "eval_flange_03",
+    "description": "Rectangular 4-bolt mounting flange plate with length 90mm, width 60mm, thickness 10mm, central bore 32mm, and bolt circle diameter 55mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "flange",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 90.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 10.0, "unit": "mm", "source_type": "user_stated"},
+        "bolt_circle_diameter": {"value": 55.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 6.5, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 27.5, "unit": "mm", "source_type": "user_stated"},
+            {"value": 0.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ],
+      "features": ["rectangular base 90x60mm", "central bore 32mm"]
+    }
+  },
+  {
+    "id": "eval_flange_04",
+    "description": "Counterbored adapter flange with outer diameter 75mm, thickness 16mm, bolt circle diameter 55mm with 4 counterbored mounting holes.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "flange",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 75.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 16.0, "unit": "mm", "source_type": "user_stated"},
+        "bolt_circle_diameter": {"value": 55.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 6.5, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 27.5, "unit": "mm", "source_type": "user_stated"},
+            {"value": 0.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ],
+      "features": ["counterbored bolt holes counterbore diameter 11mm depth 5mm", "central bore 25mm"]
+    }
+  },
+  {
+    "id": "eval_flange_05",
+    "description": "Compact three-bolt flange with outer diameter 65mm, thickness 8mm, and bolt circle diameter 48mm with 3 holes of 6mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "flange",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 65.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 8.0, "unit": "mm", "source_type": "user_stated"},
+        "bolt_circle_diameter": {"value": 48.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 6.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 24.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 0.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "eval_bracket_02",
+    "description": "U-bracket clevis mount with base plate 60mm by 40mm, plate thickness 6mm, upright leg length 45mm, with pin holes through the uprights.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "bracket",
+      "units": "mm",
+      "dimensions": {
+        "plate_thickness": {"value": 6.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_a": {"value": 60.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_b": {"value": 45.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 10.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 30.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 20.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ],
+      "features": ["U-shaped channel with two upright parallel legs"]
+    }
+  },
+  {
+    "id": "eval_bracket_03",
+    "description": "Reinforced 90-degree angle bracket with leg A 60mm, leg B 60mm, plate thickness 6mm, width 35mm, with mounting holes and stiffener.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "bracket",
+      "units": "mm",
+      "dimensions": {
+        "plate_thickness": {"value": 6.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_a": {"value": 60.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_b": {"value": 60.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 8.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 30.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 17.5, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ],
+      "features": ["triangular gusset stiffener web"]
+    }
+  },
+  {
+    "id": "eval_bracket_04",
+    "description": "Slotted motor mount bracket with leg A 80mm, leg B 50mm, plate thickness 5mm, with mounting slots.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "bracket",
+      "units": "mm",
+      "dimensions": {
+        "plate_thickness": {"value": 5.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_a": {"value": 80.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_b": {"value": 50.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 8.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 40.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 25.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ],
+      "features": ["elongated slots 8mm x 25mm for position adjustment"]
+    }
+  },
+  {
+    "id": "eval_bracket_05",
+    "description": "Unequal leg angle bracket with leg A 75mm, leg B 40mm, plate thickness 5mm, width 30mm, with mounting holes.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "bracket",
+      "units": "mm",
+      "dimensions": {
+        "plate_thickness": {"value": 5.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_a": {"value": 75.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_b": {"value": 40.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 6.5, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 37.5, "unit": "mm", "source_type": "user_stated"},
+            {"value": 15.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "eval_enclosure_02",
+    "description": "Electronics enclosure lid with length 120mm, width 80mm, height 12mm, and wall thickness 3mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "enclosure",
+      "units": "mm",
+      "dimensions": {
+        "length": {"value": 120.0, "unit": "mm", "source_type": "user_stated"},
+        "width": {"value": 80.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 12.0, "unit": "mm", "source_type": "user_stated"},
+        "wall_thickness": {"value": 3.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["recessed perimeter lip 2mm"]
+    }
+  },
+  {
+    "id": "eval_enclosure_03",
+    "description": "Cylindrical sensor housing body with length 90mm, width 60mm, height 60mm, and wall thickness 6mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "enclosure",
+      "units": "mm",
+      "dimensions": {
+        "length": {"value": 90.0, "unit": "mm", "source_type": "user_stated"},
+        "width": {"value": 60.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 60.0, "unit": "mm", "source_type": "user_stated"},
+        "wall_thickness": {"value": 6.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["cylindrical blind internal bore 48mm depth 80mm"]
+    }
+  },
+  {
+    "id": "eval_enclosure_04",
+    "description": "Two-compartment junction box with length 140mm, width 70mm, height 35mm, and wall thickness 3mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "enclosure",
+      "units": "mm",
+      "dimensions": {
+        "length": {"value": 140.0, "unit": "mm", "source_type": "user_stated"},
+        "width": {"value": 70.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 35.0, "unit": "mm", "source_type": "user_stated"},
+        "wall_thickness": {"value": 3.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["central divider partition wall 3mm"]
+    }
+  },
+  {
+    "id": "eval_plate_01",
+    "description": "Tooling fixture plate with length 160mm, width 100mm, thickness 15mm, with mounting holes.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "plate",
+      "units": "mm",
+      "dimensions": {
+        "length": {"value": 160.0, "unit": "mm", "source_type": "user_stated"},
+        "width": {"value": 100.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 15.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["3x2 grid of six 10mm holes spaced 50mm by 40mm"]
+    }
+  },
+  {
+    "id": "eval_plate_02",
+    "description": "Pocketed base plate with length 110mm, width 85mm, thickness 22mm, with a central rectangular cavity.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "plate",
+      "units": "mm",
+      "dimensions": {
+        "length": {"value": 110.0, "unit": "mm", "source_type": "user_stated"},
+        "width": {"value": 85.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 22.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["central rectangular pocket 70mm x 45mm x 14mm depth"]
+    }
+  },
+  {
+    "id": "eval_block_01",
+    "description": "Cross-drilled manifold block with length 50mm, width 50mm, height 50mm, and internal intersecting fluid ports.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "block",
+      "units": "mm",
+      "dimensions": {
+        "length": {"value": 50.0, "unit": "mm", "source_type": "user_stated"},
+        "width": {"value": 50.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 50.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["two orthogonal intersecting 12mm bore passages"]
+    }
+  },
+  {
+    "id": "eval_revolve_01",
+    "description": "V-belt pulley with outer diameter 85mm, bore diameter 16mm, width 22mm, and a V-shaped groove.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "pulley",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 85.0, "unit": "mm", "source_type": "user_stated"},
+        "bore_diameter": {"value": 16.0, "unit": "mm", "source_type": "user_stated"},
+        "width": {"value": 22.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["trapezoidal V-groove depth 10mm top width 12mm"]
+    }
+  },
+  {
+    "id": "eval_revolve_02",
+    "description": "Tapered conical adapter bushing with major diameter 36mm, minor diameter 24mm, length 40mm, and bore 14mm.",
+    "expected_status": "VERIFIED_WITHIN_CHECKED_SCOPE",
+    "spec": {
+      "object_type": "bushing",
+      "units": "mm",
+      "dimensions": {
+        "major_diameter": {"value": 36.0, "unit": "mm", "source_type": "user_stated"},
+        "minor_diameter": {"value": 24.0, "unit": "mm", "source_type": "user_stated"},
+        "length": {"value": 40.0, "unit": "mm", "source_type": "user_stated"},
+        "bore_diameter": {"value": 14.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "features": ["conical taper profile with concentric through bore"]
+    }
+  },
+  {
+    "id": "eval_gate_missing_01",
+    "description": "Cylindrical spacer with outer diameter 28mm and length 18mm, but missing the inner bore diameter.",
+    "expected_status": "NEED_INFO",
+    "spec": {
+      "object_type": "spacer",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 28.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 18.0, "unit": "mm", "source_type": "user_stated"}
+      }
+    }
+  },
+  {
+    "id": "eval_gate_missing_02",
+    "description": "L-shaped angle bracket with leg lengths 50mm and 50mm, but missing plate thickness.",
+    "expected_status": "NEED_INFO",
+    "spec": {
+      "object_type": "bracket",
+      "units": "mm",
+      "dimensions": {
+        "leg_length_a": {"value": 50.0, "unit": "mm", "source_type": "user_stated"},
+        "leg_length_b": {"value": 50.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 6.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 25.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 15.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "eval_gate_missing_03",
+    "description": "Mounting flange with outer diameter 85mm and thickness 10mm, but missing the bolt circle diameter.",
+    "expected_status": "NEED_INFO",
+    "spec": {
+      "object_type": "flange",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 85.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 10.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 8.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 30.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 0.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "eval_gate_contradict_01",
+    "description": "Cylindrical spacer with impossible dimensions: inner bore diameter 32mm exceeds outer diameter 24mm.",
+    "expected_status": "VALIDATION_FAILED",
+    "spec": {
+      "object_type": "spacer",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 24.0, "unit": "mm", "source_type": "user_stated"},
+        "inner_diameter": {"value": 32.0, "unit": "mm", "source_type": "user_stated"},
+        "height": {"value": 20.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "contradictions": [
+        {
+          "field": "inner_diameter",
+          "description": "Inner bore diameter (32.0mm) cannot exceed outer diameter (24.0mm)",
+          "candidate_values": ["24.0", "32.0"]
+        }
+      ]
+    }
+  },
+  {
+    "id": "eval_gate_contradict_02",
+    "description": "Circular flange where bolt circle diameter 90mm exceeds the outer diameter 70mm.",
+    "expected_status": "VALIDATION_FAILED",
+    "spec": {
+      "object_type": "flange",
+      "units": "mm",
+      "dimensions": {
+        "outer_diameter": {"value": 70.0, "unit": "mm", "source_type": "user_stated"},
+        "thickness": {"value": 12.0, "unit": "mm", "source_type": "user_stated"},
+        "bolt_circle_diameter": {"value": 90.0, "unit": "mm", "source_type": "user_stated"}
+      },
+      "holes": [
+        {
+          "diameter_mm": {"value": 8.0, "unit": "mm", "source_type": "user_stated"},
+          "position_xy_mm": [
+            {"value": 45.0, "unit": "mm", "source_type": "user_stated"},
+            {"value": 0.0, "unit": "mm", "source_type": "user_stated"}
+          ],
+          "through": true
+        }
+      ],
+      "contradictions": [
+        {
+          "field": "bolt_circle_diameter",
+          "description": "Bolt circle diameter (90.0mm) cannot exceed outer flange diameter (70.0mm)",
+          "candidate_values": ["70.0", "90.0"]
+        }
+      ]
+    }
+  }
+]

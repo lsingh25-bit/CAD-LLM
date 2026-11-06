@@ -1,0 +1,57 @@
+# Model configurations: Local Edge & Cloud GPU Fine-Tuning
+
+local_edge_model:
+  repo_id: "mlx-community/Qwen2.5-Coder-3B-Instruct-4bit"
+  base_checkpoint: "Qwen/Qwen2.5-Coder-3B-Instruct"
+  params: "3.09B (4-bit quantized)"
+  download_size: "1.63 GB"
+  peak_inference_memory: "1.89 GB"
+  context_length: 32768
+  framework: "mlx-lm"
+  platform: "Apple Silicon Metal"
+
+cloud_gpu_model:
+  repo_id: "moonshotai/Moonlight-16B-A3B-Instruct"
+  architecture: "MoE (DeepSeek-V3 style)"
+  total_params: "16.2B"
+  active_params: "3.0B"
+  quantization: "4-bit NF4 (BitsAndBytes)"
+  vram_footprint: "~10 GB"
+  license: "Apache-2.0"
+  target_gpu: "NVIDIA L4 (24GB) / A100 (40GB/80GB)"
+  framework: "PyTorch / Transformers / PEFT"
+
+cloud_dense_alternative:
+  repo_id: "Qwen/Qwen3-14B"
+  architecture: "Dense"
+  total_params: "14B"
+  quantization: "4-bit NF4"
+  vram_footprint: "~9 GB"
+  license: "Apache-2.0"
+
+finetuning_cloud:
+  toolkit: "peft"
+  method: "qlora"
+  optimizer: "paged_adamw_8bit"
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  batch_size: 1
+  grad_accumulation_steps: 16
+  learning_rate: 2.0e-4
+  max_seq_length: 1024
+  grad_checkpoint: true
+  save_steps: 200
+  eval_steps: 200
+
+finetuning_local:
+  toolkit: "mlx-lm"
+  method: "lora"
+  optimizer: "adamw"
+  batch_size: 2
+  grad_accumulation_steps: 2
+  learning_rate: 1.0e-4
+  num_layers: 8
+  max_seq_length: 1024
+  grad_checkpoint: true
+  save_every: 25

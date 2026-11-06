@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Model weights & adapters (large, not for git)
+models/base/*
+models/adapters/*
+!models/base/.gitkeep
+!models/adapters/.gitkeep
+*.safetensors
+*.gguf
+*.bin
+
+# Datasets (large, license-gated — see docs/data_and_licensing.md)
+data/raw/*
+data/processed/*
+data/train/*.jsonl
+data/validation/*.jsonl
+data/test/*.jsonl
+data/lora_pilot/*
+data/cadquery_m4_full/*
+data/clean_cadquery/*
+!data/**/.gitkeep
+*.tar.gz
+*.xlsx
+*.csv
+
+# Generated CAD outputs & reports
+outputs/*
+!outputs/.gitkeep
+reports/
+
+# Private/confidential reference material
+data/custom_engineering/*
+!data/custom_engineering/.gitkeep
+
+# OS & Editor
+.DS_Store
+*.swp
+*.swo
+
+# Environment & IDE
+.env
+*.env
+.idea/
+.vscode/
+
+# External reference projects (not part of this repo)
+Synqit-main 2/

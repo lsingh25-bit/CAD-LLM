@@ -1,0 +1,37 @@
+[project]
+name = "cadllm"
+version = "0.1.0"
+description = "Deterministic Text-to-Parametric-CAD generation and verification framework using CadQuery and OpenCASCADE"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+local = [
+    "mlx-lm>=0.20.0",
+    "cadquery>=2.4.0",
+    "cadquery-ocp",
+]
+cloud = [
+    "torch>=2.4.0",
+    "transformers>=4.45.0",
+    "peft>=0.13.0",
+    "bitsandbytes>=0.43.0",
+    "datasets",
+    "accelerate",
+    "tiktoken",
+    "einops",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
